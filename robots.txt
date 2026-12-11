@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /blog/_modele-article.html
+Disallow: /tools/
+Disallow: /gabarit-ville.html
+Disallow: /index.avant-ibiza.html
+Disallow: /index.avant-sections.html
+
+Sitemap: https://www.n18-maisondesoins.fr/sitemap.xml
